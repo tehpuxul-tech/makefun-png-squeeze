@@ -37,15 +37,15 @@ Whole set runs in well under the 60-second wall on one CPU.
 
 | instance | theme | bytes | scale | points |
 |----------|-------|-------|-------|--------|
-| i001 | flat | 12,484 | 13,547 | 719 |
-| i002 | rich | 51,840 | 55,063 | 706 |
-| i003 | alpha | 106,632 | 107,892 | 674 |
-| i004 | grey | 105,593 | 110,521 | 696 |
-| i005 | flat | 16,540 | 18,669 | 743 |
-| i006 | rich | 178,828 | 185,295 | 690 |
-| i007 | alpha | 60,878 | 64,285 | 702 |
-| i008 | grey | 24,885 | 26,807 | 714 |
+| i001 | flat | 12,496 | 13,547 | 718 |
+| i002 | rich | 51,852 | 55,063 | 706 |
+| i003 | alpha | 106,644 | 107,892 | 674 |
+| i004 | grey | 105,605 | 110,521 | 696 |
+| i005 | flat | 16,552 | 18,669 | 742 |
+| i006 | rich | 178,840 | 185,295 | 690 |
+| i007 | alpha | 60,890 | 64,285 | 702 |
+| i008 | grey | 24,897 | 26,807 | 714 |
 
-Score **705,500** on the practice set (house baseline fixed-paeth 1.0.0:
+Score **705,347** on the practice set (house baseline fixed-paeth 1.0.0:
 420,399). All 8 instances lossless (pixel-for-pixel, transparent pixels
-included), deterministic across two runs, total runtime ~20 s.
+included), deterministic across two runs, total runtime ~13 s.
